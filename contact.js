@@ -28,6 +28,7 @@ function deleteContactByName(name){
     const removedContact= contacts.splice(index,1);
     //due to splice, the original contact array will also be modified
 }
+
 console.log("before adding:-- ");
 viewContacts();
 
@@ -42,3 +43,4 @@ deleteContactByName("Rahul");
 viewContacts();
 console.log("view contact by name:");
 viewContactByName("Rakesh");
+
