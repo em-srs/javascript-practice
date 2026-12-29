@@ -108,11 +108,11 @@ function createCounter() {
 }
 
 let a = createCounter();
-let b = createCounter();
+let bb = createCounter();
 
 a();
 a();
-b();
+bb();
 a();
 
 //------
@@ -199,7 +199,64 @@ if([]){// an empty array is NOT falsy, so it is Truthy--> so it will run.
 }
 
 
+//----------------------------------------------------
+//functions
+//-----------
+function add(a,b){
+    return a+b;
+}
 
+let result=add(2,3);
+console.log(result);
+
+//three ways to declare a function
+//1. function declaration
+function display(){
+    console.log("hey brother");
+}
+//2. function expression
+const display2=function(){
+    console.log("hey sister");
+}
+
+//3. Arrow function
+const display3=()=>{
+    console.log("hey friend");
+}
+//-----------------------
+
+function show(){
+    console.log(10);
+}
+let res=show();
+console.log(res);
+//------------------------------
+function multiply(a, b) {
+  return a * b;
+}
+
+console.log(multiply(3, 4));
+console.log(multiply(3)); //Nan--> Not a number
+
+//------------------------------------
+function add(a,b){
+    console.log("inside the function");
+    return(a+b);
+    console.log("wont be printed");// code after the return statement will never be executed
+}
+let resultt=add(2,3);// add runs and prints "Inside function" and stores its return value inside result
+console.log(resultt); // prints 5
+// //----------------------------------------
+let count=0;
+function greet(){
+    console.log("hello",count++);
+    console.log(count);
+}
+greet();
+greet();
+greet();
+greet();
+//------------------------------------------------------------------------------------
 
 
 
