@@ -75,6 +75,57 @@ counter();//prints 3
 
 //this keeps getting access to the outer functions count variable even when outer function has stopped its execution
 
+//-----------------------------------------
+function outer(){
+    let x=10;
+    return function(){
+        console.log(x);
+    };
+}
+let show=outer();
+show();
+
+//----------
+function outer() {
+    let x=10;
+    function show(){
+        console.log(x);
+    }
+    x=20;
+    return show;
+}
+let ff=outer();
+ff();
+//----------
+console.log("ques 3");
+function createCounter() {
+  let count = 0;
+
+  return function () {
+    count++;
+    console.log(count);
+  };
+}
+
+let a = createCounter();
+let b = createCounter();
+
+a();
+a();
+b();
+a();
+
+//------
+function outer(){
+  let x=5;
+  return function(){
+    x+=2;
+    return x;
+  };
+}
+let ff2=outer();
+console.log(ff2());
+console.log(ff2());
 
 
 
