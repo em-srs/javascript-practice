@@ -128,9 +128,32 @@ console.log(ff2());
 console.log(ff2());
 
 
+//-------------------------------------------------
+
+console.log(typeof 10);
+console.log(typeof undefined);
+console.log(typeof null); //tricky--> this is a js historical bug
+
+//a variable can hold different data types at different times of usage
+let val=10;
+console.log(typeof val, val);
+val="10";
+console.log(typeof val, val);
+
+let resultVal=Number(val);
+console.log("After type conversion: ", typeof resultVal,val)
 
 
+//type co-ercion
+console.log("but in case of addition it concatenates the number with the string and prints it as a whole string","5"+2);
+console.log("due to type coercion it converts the string into number automatically, so difference takes place: ","5"-2);
 
+//--------------------------------
+let x='50';
+x=Number(x);
+x=x+10;
+console.log(x);
+//-------------------------------------
 
 
 
