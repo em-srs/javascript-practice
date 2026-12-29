@@ -395,7 +395,16 @@ runn(()=>{
 })
 
 
-
+//CLOSURES-->
+//it helps an inner function to remember or retain the access to variables from its outer or surrounding scope, even after the outer function finishes executing
+function outerrr(){
+    let msg="hello";
+    function inner(){
+        console.log(msg);
+    }
+    inner();
+}
+outer();
 
 
 

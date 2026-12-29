@@ -59,11 +59,35 @@
 // const triply= createMultiplier(3);
 // console.log(triply(7));
 
-//-----------------------------------------------
-function runn(callback){
-    console.log("system running");
-    callback();
-}
-runn(()=>{
-    console.log("CALLBACK CALLED!--> yes, it is running properly!");
-})
+// //-----------------------------------------------
+// function runn(callback){
+//     console.log("system running");
+//     callback();
+// }
+// runn(()=>{
+//     console.log("CALLBACK CALLED!--> yes, it is running properly!");
+// })
+
+///------------------------callback ques----------------
+// function outerrr(){
+//     let msg="hello";
+//     function inner(){
+//         console.log(msg);
+//     }
+//     inner();
+// }
+// outerrr();
+
+
+// function bahar(){
+//     let count=0;
+//     function inner(){
+//         count++;
+//         console.log(count);
+//     }
+//     return inner;
+// }
+// const county=bahar();
+// county();
+// county();
+
