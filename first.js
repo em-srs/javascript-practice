@@ -181,6 +181,23 @@ console.log(2 == true);// FALSE cause here it compares 2 with 1 and 2 is not euq
 console.log("boolean");
 console.log(Boolean(2)); //true
 
+//---------------------------------
+//------------
+//truthy and falsy values
+
+//these are the falsy values--.
+// false, 0, "", null, undefined, Nan
+if(0){ // since 0 is a falsy value--> if condition is false--> so the else block will run
+    console.log("yes it was zero");
+}
+else{
+    console.log("No it was not zero");
+}
+
+if([]){// an empty array is NOT falsy, so it is Truthy--> so it will run.
+    console.log("empty array CCCC");
+}
+
 
 
 
