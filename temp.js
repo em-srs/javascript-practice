@@ -172,3 +172,22 @@ for (let i = 0; i < 3; i++) {
 }
 
 // Output: 1, then 3
+
+
+fns=[]
+for(var i=0;i<3;i++){
+  fns.push(()=>i);
+}
+console.log(fns)
+//0,1,2,3
+
+
+const a={m:1}
+a.m=2
+delete a.m
+a.m=3
+console.log(a.m);
+
+// for(const i=0;i<3;i++){
+
+// }
