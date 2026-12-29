@@ -16,7 +16,82 @@ b=23;
 console.log(a,b);
 // age=22;
 // console.log(name,age);
-
+console.log("------------------------------------------------------------------------------")
 //Objects in javascript
+let StudentInfo={
+    name:"Sunny",
+    branch:"CSE",
+    job:"intern"
+};
+console.log(Object);
 
-.. 
+let Student= new Object(); //creating an object via the Object constructor
+//now we assign the properties of the objects
+Student.name="Amit",
+Student.branch="IT",
+Student.job="full stack dev";
+console.log(Student);
+
+
+//accessing each object's properties
+console.log("Sunny's branch is: ",StudentInfo.branch);
+console.log("Amit's job is: ",Student.job);
+Student.age=21;
+console.log("Amit's age was added later in the Student property : ",Student.age);
+
+//deleting or removing a property
+delete Student.branch;
+console.log("After deletion of one property from Student: ",Student);
+let p={
+    a:1,
+    f(){  console.log(this.a);  },
+    x: ()=>{
+        console.log(this.a);}
+};
+p.f();
+// console.log("for the f* function ",p.f());
+console.log("now x:-->");
+p.x();
+
+console.log("closures-->");
+function Createcounter(){
+    let count=0;
+    return function(){
+        count++;
+        console.log(count);
+    };
+}
+let counter=Createcounter(); 
+//when js reaches the above line, it calls createCounter() first
+//and, whatever it return is then stored in counter variable
+//it return count=0 along with its lexical scope and the whole function inside it.
+//now pass on to the next line
+counter(); //Since the returned function was stored in the counter variable
+//then when we call the count()--> that returned function executes
+//when executing, it calles crateCounter again and uses the same count=0
+//and prints 1
+counter();//prints 2
+counter();//prints 3
+
+//this keeps getting access to the outer functions count variable even when outer function has stopped its execution
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
