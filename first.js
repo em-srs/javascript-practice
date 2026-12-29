@@ -155,6 +155,32 @@ x=x+10;
 console.log(x);
 //-------------------------------------
 
+//strict and loosy inqueality
+// 1
+console.log(10 == "10");
+console.log(10 === "10");
+
+//--
+// 2
+console.log(0 == false); //here we checked its value only, and in logics false is equivalent to 0
+console.log(0 === false); //number and booleans are two different types
+//---
+// 3
+console.log(null == undefined);
+console.log(null === undefined);
+
+//-----
+// 4
+console.log("" == 0);
+console.log("" === 0);//string and number are different types
+//----
+// 5: Think carefully!
+console.log(1 == true);
+console.log(2 == true);// FALSE cause here it compares 2 with 1 and 2 is not euqal to 1
+//but
+console.log("boolean");
+console.log(Boolean(2)); //true
+
 
 
 
