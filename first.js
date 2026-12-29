@@ -256,6 +256,20 @@ greet();
 greet();
 greet();
 greet();
+
+
+//-------
+let arr=[1,2,45,5,6,2,84,5,5,8,66,5,2,22,8,5,7,8,5,4];
+const EvenArr=(arr,n)=>{
+    for(let i=0;i<arr.length;i++){
+    if(arr[i] % 2===0){
+        console.log(arr[i]," ");
+    }
+    };
+}
+let nn=arr.length;
+EvenArr(arr,nn);
+
 //------------------------------------------------------------------------------------
 
 
