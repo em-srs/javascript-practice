@@ -50,11 +50,20 @@
 // console.log(calc(4,3,add));
 // console.log(calc(4,3,multiply));
 
-//------------------------------------------
-function createMultiplier(a){
-  return function(x){
-    return x*a;
-  }
+// //------------------------------------------
+// function createMultiplier(a){
+//   return function(x){
+//     return x*a;
+//   }
+// }
+// const triply= createMultiplier(3);
+// console.log(triply(7));
+
+//-----------------------------------------------
+function runn(callback){
+    console.log("system running");
+    callback();
 }
-const triply= createMultiplier(3);
-console.log(triply(7));
+runn(()=>{
+    console.log("CALLBACK CALLED!--> yes, it is running properly!");
+})

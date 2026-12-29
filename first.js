@@ -364,6 +364,35 @@ const b3 = greet();
 console.log(typeof a);
 console.log(typeof b3); //b stored the return value of the function
 console.log(a()); 
+//----------------------------------------------
+function byebye(){
+  console.log("Goodbye");
+}
+function greetUser(name,fn){
+  console.log(`Hello ${name}`);
+  fn();
+}
+greetUser("Sunny",byebye);
+
+
+//-------------------------------
+function greet(name) {
+  console.log("Hello", name);
+}
+
+function processUser(callback) {
+  callback("Sunnyyyyyyyyyy"); // passes "Sunny" to greet
+}
+
+processUser(greet); // Hello Sunny
+
+//------
+function runn(callback){
+    console.log("system running");
+}
+runn(()=>{
+    console.log("yes it is running properly!");
+})
 
 
 
