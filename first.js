@@ -328,6 +328,45 @@ let yy=10; //outer block--> acts as enclosing scope for the inner var variable
 console.log(yy);
 
 
+///-------------------------------
+//first class function mean we can treat a function like many other values: like pass it to another function, or return it from a function
+
+const greet=function(){
+    console.log("hello");
+}
+greet();
+
+function greetty(){
+    console.log("hello, printed by runner function");
+}
+function runner(greetty){
+    greetty();
+}
+runner(greetty);
+
+// we can also return a funciton
+function outer(){
+    return function(){
+        console.log("hello by return function");
+    };
+}
+const sayHello=outer();//calls the outer fn and stores its return funciton inside sayHello variable
+sayHello();
+
+//ques 1-> function vs function call
+function greet() {
+  return "Hello";
+}
+
+const a = greet; //stored the function itself
+const b3 = greet();
+
+console.log(typeof a);
+console.log(typeof b3); //b stored the return value of the function
+console.log(a()); 
+
+
+
 
 
 
