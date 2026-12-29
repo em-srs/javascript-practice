@@ -271,8 +271,61 @@ let nn=arr.length;
 EvenArr(arr,nn);
 
 //------------------------------------------------------------------------------------
+//HOSITING---->
+//before executing the scope's code, JS sets up its declarations and we can even access it before that.
+//what happens we we access it early depends on how it is declared
+
+// console.log(a);
+// var a=10;
+// console.log(a);
+// //--
+// console.log(b);
+// let b=20; // Reference error cannot access b cause it is not initialized
+
+// console.log(show()); //undefined or show() is not a function here error
+// var show=function(){
+//     console.log("hello");
+// }
+// show(); // can print "hello" but not right now,cause the function is stored inside a variable
+
+//----------------------------------------------------------------------------
+//TEMPORAL DEAD ZONE
+//IT IS A PERIOD when a variable cannot be accessed yet, until its declaration
+console.log(a2); //var is hoisted and initalized with undefined
+var a2=10;
+
+//cause reference error in case of let and const
+console.log(bbb)// but let and const are not like that--> here let is in TDZ
+//meaning its value could not be accessed until its declaration
+let bbb=22; 
+console.log(bbb); //now it will print the value easily, it is OUT OF TDZ
+
+//-----------------------------------------------------------------------
+//shadowing--> happens  an inner scope declares a variable with the same name as one in an outer scope
+
+let x2=10;
+{
+    let x2=20;
+    console.log("inside the block-> ",x);
+}
+console.log(x2);
+
+//but in the case of var, its value changes cause var is global or function scoped where as let and const are block scoped
+var a3=20;
+{
+    var a3=30;
+    console.log("inside the block: ",a);
+}
+console.log(a);// var's value changes everywhere in the entire scope
 
 
+//illegal shadowing
+let yy=10; //outer block--> acts as enclosing scope for the inner var variable
+{ // var cause CONFLICT with the outer block scope and it is not allowed
+    // var yy=20;//Syntax error--> identifier y has been already declared
+    console.log("inside the block: ",y);
+}
+console.log(yy);
 
 
 
